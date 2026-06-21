@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Transacción</title>
+    <style type="text/css">
+        body{
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        .contenedor{
+            width: 400px;
+            margin: 50px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input{
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        button{
+            width: 100%;
+            padding: 10px;
+		    background:linear-gradient(to bottom, rgb(66, 0, 171), rgb(255, 0, 85) );
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="contenedor">
+    <h2>Transacción del pago</h2>
+
+    <form action="transaccionrealizada.html" target="_blank" >
+
+        <input type="text" placeholder="Nombres" required>
+        <input type="text" placeholder="Apellidos" required>
+        <input type="number" placeholder="Número de tarjeta" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <input type="number" placeholder="Teléfono" required>
+        <input type="text" placeholder="Dirección" required>
+
+        <button type="submit">Continuar</button>
+    </form>
+</div>
+
+</body>
+</html>
